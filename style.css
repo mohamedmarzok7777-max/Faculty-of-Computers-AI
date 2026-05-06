@@ -1,0 +1,92 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+/* الهيدر */
+header {
+    background-color: rgb(163, 235, 85);
+    color: white;
+    padding: 15px;
+}
+
+/* اللوجو */
+img {
+    width: 60px;
+    vertical-align: middle;
+}
+
+/* عنوان الهيدر */
+h1 {
+    display: inline;
+    margin-left: 10px;
+}
+
+/* النافبار */
+nav {
+    background-color: rgb(54, 251, 0);
+    padding: 10px;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+ul {
+    list-style-type: square;
+    text-align: left;
+    width: 60%;
+    margin: auto;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+button {
+    background-color: rgb(249, 150, 0);
+    color: white;
+}
+
+#department {
+    width: 70%;
+    margin: auto;
+    border-collapse: collapse; /* يخلي الحدود متصلة */
+    background-color: white;
+}
+
+ #department th, td {
+    border: 2px solid rgb(107, 180, 5); /* الخطوط حوالين الخلايا */
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+}
+
+#department th {
+    background-color: rgb(87, 201, 17);
+    color: white;
+}
+.map{
+width: 400px;
+height:auto;
+}
+/* تأثير عند المرور */
+tr:hover {
+    background-color: #f0f0f0;
+}
+input {
+    padding: 5px;
+    margin: 5px;
+}
